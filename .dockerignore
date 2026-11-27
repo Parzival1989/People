@@ -1,0 +1,15 @@
+bin/
+obj/
+node_modules/
+web/dist/
+src/People.Api/wwwroot/
+*.db
+*.db-shm
+*.db-wal
+.env
+.vs/
+.idea/
+TestResults/
+.git/
+docs/
+tests/
